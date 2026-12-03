@@ -1,5 +1,5 @@
 {% set name = "tomtoolkit" %}
-{% set version = "3.1.1" %}
+{% set version = "3.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/tomtoolkit-{{ version }}.tar.gz
-  sha256: 719afa5e730955e299dfa0929b8b87f9af88c5e976239abe095ce59b63374749
+  sha256: 1192dc883ecde805f1d3e48155ac0e9b469e8826cb2389b679e7b0eaf10ab183
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
